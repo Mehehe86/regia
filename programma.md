@@ -1,108 +1,96 @@
-# Corso di regia teatrale e operistica
+# Estetica e linguaggi della regia d'opera
 
-*Estetica, drammaturgia e linguaggi della rappresentazione scenica*
+Versione 0.2
 
-Versione 0.1 — programma di lavoro, modificabile.
+## Obiettivi
 
-## Obiettivi e metodo
+Acquisire strumenti concettuali e vocabolario specialistico per comprendere ciò che si vede a teatro, riconoscere i procedimenti artistici della regia, interpretarne le ragioni e valutarne l'efficacia. Il corso privilegia lo sguardo dello spettatore e l'analisi estetica rispetto alla storia della regia e alle tecniche pratiche di palcoscenico.
 
-Studiare la regia come disciplina artistica, estetica e interpretativa, con particolare attenzione all'opera lirica e contributi da teatro di prosa, filosofia, storia dell'arte e cinema. Non è un corso di organizzazione delle prove o tecnica di palcoscenico. Ogni lezione comprende teoria, fonti bibliografiche verificate, analisi di spettacoli, confronto di soluzioni e, quando pertinente, esercitazioni e discussione critica. Il programma comprende 40 lezioni indicative in 10 moduli e un progetto finale.
+## 1. I linguaggi della rappresentazione
 
-## I. Fondamenti ed estetica della regia
+- Realismo e naturalismo: verosimiglianza, riproduzione della realtà, riconoscibilità degli ambienti e dei comportamenti; differenze tra realismo e naturalismo.
+- Realismo poetico: trasfigurazione della realtà attraverso luce, atmosfera, memoria e sensibilità artistica.
+- Simbolismo: rappresentazione di idee e stati d'animo attraverso immagini e oggetti portatori di significati ulteriori.
+- Astrazione: superamento della rappresentazione figurativa; spazio, forme, colori e movimenti come linguaggi autonomi.
+- Espressionismo: deformazione della realtà esteriore per rappresentare la dimensione interiore.
+- Realismo psicologico e trasposizione contemporanea: dinamiche umane e sociali ricostruite in contesti differenti da quello originario.
+- Surrealismo e dimensione onirica: sogno, inconscio, associazioni inattese e superamento della logica ordinaria.
 
-1. Che cos'è la regia: opera, interpretazione e rappresentazione.
-2. L'autonomia artistica del regista e il concetto di autorialità.
-3. Fedeltà, tradimento e reinterpretazione dell'opera.
-4. Mimesi, realtà, finzione e convenzione teatrale.
+Distinguere categorie non necessariamente alternative: una regia contemporanea può essere naturalistica, una regia astratta può essere simbolica, una regia ambientata nell'epoca originale può essere espressionista.
 
-Autori di riferimento: Aristotele, Hans-Georg Gadamer, Umberto Eco, Peter Brook.
+## 2. La semiotica della scena
 
-## II. Storia della regia
+- Segno teatrale.
+- Simbolo, icona e indice.
+- Metafora, metonimia e sineddoche.
+- Allegoria.
+- Denotazione e connotazione.
+- Intertestualità.
+- Polisemia e ambiguità.
 
-5. Il teatro prima della nascita della regia moderna.
-6. La rivoluzione di Stanislavskij, Appia e Craig.
-7. Il Novecento: Mejerchol'd, Brecht, Artaud e il superamento del naturalismo.
-8. La regia operistica: dalla tradizione al Regietheater contemporaneo.
+Studiare come la scena produce significati e distinguere interpretazioni fondate da associazioni arbitrarie dello spettatore.
 
-Autori di riferimento: Adolphe Appia, Edward Gordon Craig, Konstantin Stanislavskij, Bertolt Brecht, Antonin Artaud.
+## 3. L'estetica dell'immagine scenica
 
-## III. Drammaturgia musicale
+- Composizione: simmetria, equilibrio, proporzioni, geometria.
+- Spazio e vuoto: scala, isolamento, distanza, monumentalità.
+- Luce e ombra: chiaroscuro, visibilità, atmosfera, gerarchia.
+- Colore: contrasto, temperatura, armonia, valore espressivo.
+- Materia: superfici, consistenza, materiali e significati.
+- Iconografia: archetipi visivi, citazioni pittoriche e tableaux vivants.
+- Categorie estetiche: bello, sublime, perturbante, grottesco, tragico, kitsch e camp.
 
-9. Il rapporto tra musica, parola e azione.
-10. La partitura come fonte di informazioni drammaturgiche.
-11. Il tempo musicale e il tempo dell'azione scenica.
-12. La forma musicale come struttura drammatica: arie, duetti, concertati, finali e leitmotiv.
+Leggere lo spettacolo anche attraverso gli strumenti dell'analisi pittorica, fotografica e architettonica.
 
-Autori di riferimento: Carl Dahlhaus, Gerardo Guccini, Giorgio Pagannone, Gilles de Van.
+## 4. Le strategie interpretative del regista
 
-## IV. L'interpretazione drammaturgica
+- Attualizzazione: rendere riconoscibili nel presente i conflitti dell'opera.
+- Trasposizione: spostare l'azione in un altro contesto storico o sociale.
+- Decontestualizzazione: eliminare o sospendere le coordinate originarie.
+- Universalizzazione: evidenziare dinamiche umane che trascendono il contesto.
+- Rilettura politica: potere, ideologia e strutture sociali.
+- Rilettura psicoanalitica: desideri, traumi e dinamiche inconsce.
+- Demitizzazione: ricondurre il mito alla dimensione umana e materiale.
+- Decostruzione: mettere in discussione presupposti e gerarchie dell'opera.
+- Metateatro: rendere visibile il meccanismo della rappresentazione.
+- Straniamento: creare una distanza critica fra spettatore e azione.
+- Regietheater, fedeltà e interpretazione, limiti dell'autonomia registica.
 
-13. Analisi del testo, della trama e della struttura drammatica.
-14. Temi, motivi, sottotesto e conflitto.
-15. Il punto di vista e la distribuzione delle informazioni.
-16. Dal testo alla concezione registica: costruire un'ipotesi interpretativa.
+## 5. La drammaturgia della musica
 
-Esercitazione: tre chiavi di lettura della stessa opera, verificate rispetto al libretto e alla partitura.
+Rapporto fra musica e scena: parallelismo, contrappunto, ridondanza, contrasto, anticipazione e ironia drammatica. Tempo musicale, sospensione dell'azione durante le arie, concertati, ouvertures, preludi, motivi ricorrenti e informazioni offerte dall'orchestra indipendentemente dalle parole dei personaggi. Carl Dahlhaus come possibile riferimento teorico.
 
-## V. Il linguaggio visivo della scena
+## 6. La narrazione scenica
 
-17. Lo spazio scenico: architettura, proporzioni, pieni e vuoti.
-18. La composizione dell'immagine: geometria, equilibrio, prospettiva e gerarchie visive.
-19. La luce, il colore, la materia e le loro funzioni espressive.
-20. Iconografia, simboli, metafore e riferimenti alla storia dell'arte.
+- Focalizzazione e punto di vista.
+- Sottotesto.
+- Azioni parallele.
+- Prolessi e analessi.
+- Temporalità soggettiva.
+- Spazio mentale.
+- Montaggio scenico.
+- Motivi visivi: ripetizione e trasformazione.
 
-Autori di riferimento: Rudolf Arnheim, Erwin Panofsky, Adolphe Appia, Vasilij Kandinskij.
+Integrare strumenti della narratologia, del cinema e della letteratura.
 
-## VI. Il personaggio, il corpo e il gesto
+## 7. Il corpo e la presenza scenica
 
-21. La costruzione psicologica del personaggio.
-22. Desiderio, motivazione, conflitto e relazioni di potere.
-23. Il corpo, il gesto, l'immobilità e lo sguardo.
-24. L'individuo e la collettività: il coro come soggetto drammaturgico.
+Prossemica, gestualità, immobilità, stilizzazione del movimento, sguardo, relazione fra individuo e massa. Rappresentazione fisica del potere, dell'intimità, della violenza e della solitudine. Studiare percezione e significato, non le tecniche di recitazione.
 
-Autori di riferimento: Konstantin Stanislavskij, Bertolt Brecht, Jerzy Grotowski, Eugenio Barba.
+## 8. La critica della regia
 
-## VII. Il tempo e la narrazione scenica
+Coerenza interna, pertinenza drammaturgica, leggibilità dei simboli, originalità, stratificazione dei significati, rapporto con la musica, forza delle immagini. Distinzione fra intenzione artistica e risultato effettivo, fra giudizio estetico argomentato e gusto personale.
 
-25. Ritmo, durata, attesa e sospensione.
-26. Memoria, sogno, allucinazione e rappresentazione dell'interiorità.
-27. Simultaneità, azioni parallele e montaggio scenico.
-28. Lo spazio e il tempo soggettivi: rappresentare ciò che non è visibile.
+## Metodo di studio
 
-## VIII. Poetiche e linguaggi della regia
+Non prevedere lezioni esclusivamente storiche o monografiche sui singoli registi. Strehler, Chéreau, Wilson, Castellucci, Michieletto, Carsen, Tcherniakov e altri saranno studiati attraverso spettacoli e sequenze pertinenti ai concetti affrontati. La storia sarà utilizzata quando utile alla comprensione delle idee.
 
-29. Realismo, naturalismo e realismo poetico.
-30. Simbolismo, espressionismo, astrazione e minimalismo.
-31. Straniamento, teatro politico e rilettura ideologica.
-32. Metateatro, attualizzazione, trasposizione e teatro postdrammatico.
+Non fissare a priori il numero delle lezioni: ogni argomento sarà sviluppato secondo la profondità necessaria. Le lezioni comprenderanno teoria, terminologia specialistica, fonti bibliografiche verificate, esempi documentati, analisi comparate di allestimenti e discussione critica. Distinguere dichiarazioni documentate dei registi, osservazioni e interpretazioni. Le esercitazioni privilegeranno la lettura e l'analisi di ciò che si vede a teatro.
 
-Autori di riferimento: Bertolt Brecht, Antonin Artaud, Hans-Thies Lehmann, Patrice Pavis.
+## Organizzazione dei materiali
 
-## IX. I grandi registi d'opera
-
-33. Visconti, Strehler, Zeffirelli, Ponnelle e Ronconi.
-34. Wieland Wagner, Chéreau e la tradizione del Regietheater.
-35. Wilson, Sellars, Carsen e Castellucci.
-36. Tcherniakov, Herheim, Bieito, Warlikowski, Kosky e Michieletto.
-
-Le lezioni possono essere ampliate in seminari dedicati ai singoli registi, attraverso spettacoli e documenti originali.
-
-## X. Elaborazione di un progetto registico
-
-37. Scelta dell'opera, documentazione e analisi preliminare.
-38. Elaborazione della concezione drammaturgica.
-39. Definizione dell'universo visivo e del linguaggio scenico.
-40. Stesura, discussione e valutazione del progetto registico.
-
-Risultato finale: quaderno di regia con interpretazione, motivazioni estetiche, riferimenti iconografici e descrizione delle principali soluzioni sceniche.
-
-## Organizzazione proposta dei materiali
-
-- `programma.md`: programma del corso.
-- `lezioni/`: dispense numerate.
-- `bibliografia.md`: riferimenti bibliografici verificati.
-- `analisi/`: analisi di spettacoli e confronti.
-- `esercitazioni/`: consegne, elaborati e discussioni.
-- `progetto-finale/`: quaderno di regia.
-
-I riferimenti indicati nel programma sono orientativi; titoli, edizioni, pagine e materiali audiovisivi saranno verificati durante la preparazione delle lezioni. Distinguere fatti documentati, interpretazioni critiche e ipotesi creative.
+- programma.md: piano di studi.
+- lezioni/: dispense.
+- bibliografia.md: riferimenti bibliografici verificati.
+- analisi/: analisi di spettacoli e confronti.
+- esercitazioni/: eventuali esercizi di lettura e analisi.
